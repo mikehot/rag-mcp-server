@@ -130,6 +130,7 @@ uv run pytest                # unit + contract tests (mocked backend, no live se
 uv run python scripts/verify_mcp_stdio.py  # verify real stdio MCP initialize + tools/list handshake
 uv run ruff check .          # lint
 uv run ruff format .         # format
+uv run mypy src              # type check
 uv run rag-mcp-server        # run for real against RAG_MCP_BACKEND_BASE_URL (needs the Java backend up)
 ```
 
